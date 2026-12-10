@@ -3,6 +3,10 @@
 0="${${ZERO:-${0:#$ZSH_ARGZERO}}:-${(%):-%N}}"
 0="${${(M)0:#/*}:-$PWD/$0}"
 
+if (( $+functions[zpm] )); then
+  zpm load zpm-zsh/colors
+fi
+
 typeset -g pr_correct
 pr_correct="${c[cyan]} Change ${c[red]}${c[bold]}%R${c[reset]}${c[cyan]} to ${c[green]}${c[bold]}%r${c[reset]}${c[cyan]}? "
 pr_correct+='('
