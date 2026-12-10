@@ -8,6 +8,10 @@ Plugin will create a global variable that can be displayed in prompts.
 SPROMPT='$pr_correct ...REST OF PROMPT'
 ```
 
+## Settings
+
+None. The prompt text is fixed.
+
 ## Prerequisites
 
 #### This plugin depends on [zsh-colors](https://github.com/zpm-zsh/colors).
