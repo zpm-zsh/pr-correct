@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "plugin": "zpm-zsh/pr-correct",
+  "name": "Correction",
+  "description": "Spelling-correction question: Change typo to fix? (Yes, No, Abort, Edit).",
+  "target": "SPROMPT",
+  "variable": "pr_correct",
+  "async": true,
+  "requires": {
+    "plugins": [
+      "zpm-zsh/colors"
+    ]
+  },
+  "settings": {},
+  "variants": [
+    {
+      "id": "default",
+      "description": "The question zsh asks when it offers to correct a mistyped command.",
+      "sample": [
+        {
+          "text": " Change ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "gti",
+          "style": [
+            "red",
+            "bold"
+          ]
+        },
+        {
+          "text": " to ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "git",
+          "style": [
+            "green",
+            "bold"
+          ]
+        },
+        {
+          "text": "? (",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "Y",
+          "style": [
+            "green",
+            "underline"
+          ]
+        },
+        {
+          "text": "es",
+          "style": [
+            "green"
+          ]
+        },
+        {
+          "text": ", ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "N",
+          "style": [
+            "red",
+            "underline"
+          ]
+        },
+        {
+          "text": "o",
+          "style": [
+            "red"
+          ]
+        },
+        {
+          "text": ", ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "A",
+          "style": [
+            "red",
+            "underline"
+          ]
+        },
+        {
+          "text": "bort",
+          "style": [
+            "red"
+          ]
+        },
+        {
+          "text": ", ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "E",
+          "style": [
+            "yellow",
+            "underline"
+          ]
+        },
+        {
+          "text": "dit",
+          "style": [
+            "yellow"
+          ]
+        },
+        {
+          "text": ") ",
+          "style": [
+            "cyan"
+          ]
+        },
+        {
+          "text": "> ",
+          "style": [
+            "blue"
+          ]
+        }
+      ]
+    }
+  ]
+}
